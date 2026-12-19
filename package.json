@@ -16,7 +16,7 @@
     "solid-js": ">=1.9.0"
   },
   "dependencies": {
-    "croner": "^11.0.1",
+    "croner": "^11.2.0",
     "ksuid": "^3.0.0"
   }
 }
