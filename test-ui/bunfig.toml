@@ -1,4 +1,8 @@
 preload = ["@opentui/solid/preload"]
 
+[install]
+# Only install package versions published at least 48 hours (2 days) ago
+minimumReleaseAge = 172800 # seconds
+
 [test]
 preload = ["@opentui/solid/preload"]
